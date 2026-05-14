@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gym Management Admin Panel</title>
+    <link rel="stylesheet" href="admin2.css">
+</head>
+<body>
+    <header>
+        <h1>Gym Management Admin Panel</h1>
+        <nav>
+            <ul>
+                <li><a href="#user-management">User  Management</a></li>
+                <li><a href="#membership-management">Membership Management</a></li>
+                <li><a href="#class-scheduling">Class Scheduling</a></li>
+                <li><a href="#equipment-management">Equipment Management</a></li>
+                <li><a href="#reports">Reports</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="user-management">
+            <h2>User Management</h2>
+            <form id="user-form">
+                <input type="text" id="user-name" placeholder="Name" required>
+                <input type="email" id="user-email" placeholder="Email" required>
+                <input type="tel" id="user-contact" placeholder="Contact Number" required>
+                <label for="membership-start">Membership Start Date:</label>
+                <input type="date" id="membership-start" required>
+                <label for="membership-finish">Membership Finish Date:</label>
+                <input type="date" id="membership-finish" required>
+                <button type="submit">Add User</button>
+            </form>
+            <div id="user-list"></div>
+        </section>
+
+        <!-- Other sections can be added here -->
+    </main>
+
+    <script src="admin2.css"></script>
+</body>
+</html>
